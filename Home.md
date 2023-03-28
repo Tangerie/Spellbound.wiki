@@ -21,8 +21,10 @@ You can break the Action pin to make things easier (as seen in the image above) 
 *Event Name* - The name of your keybind (to be shown in the config menu)
 
 
-## Full Example
-![image](https://user-images.githubusercontent.com/42930268/228122654-132a9b26-1651-4f4a-8853-f76935af57fe.png)
+## Elder Wand Example (from ExampleBPAppaMod)
+**Before**
+![image](https://user-images.githubusercontent.com/42930268/228138859-a8973979-1b66-43dd-ad94-0170dad803bc.png)
 
-This creates a keybind with the `Tab` key. (Note: If you don't have the same parameters on a node, try breaking the struct pin or using a `Make struct` pin)
+**After (Using Spellbound)**
+![image](https://user-images.githubusercontent.com/42930268/228140666-57c8de6b-4ae6-4187-be88-f7a849846e35.png)
 
