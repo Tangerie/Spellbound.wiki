@@ -26,5 +26,6 @@ You can break the Action pin to make things easier (as seen in the image above) 
 ![image](https://user-images.githubusercontent.com/42930268/228138859-a8973979-1b66-43dd-ad94-0170dad803bc.png)
 
 **After (Using Spellbound)**
-![image](https://user-images.githubusercontent.com/42930268/228140666-57c8de6b-4ae6-4187-be88-f7a849846e35.png)
+![image](https://user-images.githubusercontent.com/42930268/228140854-ac783e4b-310c-4eea-b2d8-9a52d358c829.png)
+
 
