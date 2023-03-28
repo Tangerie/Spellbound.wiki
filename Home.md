@@ -1,3 +1,5 @@
+[Mod Download](https://www.nexusmods.com/hogwartslegacy/mods/1192)
+
 # How to implement in your mod
 
 ## Adding to your project
