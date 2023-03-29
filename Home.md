@@ -6,7 +6,7 @@
 In the `Content/CustomContent` directory run `git clone https://github.com/Tangerie/Spellbound.git` and then open the uProject
 
 ## Registering
-On your `EventBeginPlay` add the following node
+On your `EventBeginPlay` add the following node. Note: It's best to bind in an actor rather than the map level.
 
 ![image](https://user-images.githubusercontent.com/42930268/228121987-83e60adb-4021-48d6-a311-9a9d12d052fa.png)
 
